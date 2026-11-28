@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="340" viewBox="0 0 1440 340" role="img" aria-labelledby="title desc">
+  <title id="title">AlkhHady — Cybersecurity, Software Development, Research</title>
+  <desc id="desc">A deep navy technical editorial banner with blue geometric linework and the AlkhHady wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061529"/>
+      <stop offset="0.58" stop-color="#0A2140"/>
+      <stop offset="1" stop-color="#07182D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#54D3EE"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#88B8E8" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <clipPath id="rightClip"><path d="M875 0H1440V340H790L875 0Z"/></clipPath>
+  </defs>
+  <rect width="1440" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1440" height="340" rx="18" fill="url(#grid)"/>
+  <path d="M0 292H1440" stroke="#6CA6E8" stroke-opacity=".22"/>
+  <path d="M70 54H1370" stroke="#6CA6E8" stroke-opacity=".22"/>
+  <g fill="#A9C6E5" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.4">
+    <text x="72" y="38">PERSONAL PROFILE</text>
+    <text x="1368" y="38" text-anchor="end">CYBERSECURITY / SOFTWARE / RESEARCH</text>
+  </g>
+  <g clip-path="url(#rightClip)">
+    <path d="M930 340L1124 54H1440V340Z" fill="#0E2D55" opacity=".62"/>
+    <path d="M1034 340L1228 54H1440" fill="none" stroke="#5DA6FA" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M1110 340L1304 54H1440" fill="none" stroke="#5DA6FA" stroke-opacity=".34" stroke-width="2"/>
+    <path d="M882 300L1080 86H1370" fill="none" stroke="#54D3EE" stroke-opacity=".42" stroke-width="1.5"/>
+    <path d="M962 340L1160 126H1440" fill="none" stroke="#54D3EE" stroke-opacity=".25" stroke-width="1.5"/>
+    <path d="M1040 90V292M1120 90V292M1200 90V292M1280 90V292M1360 90V292" stroke="#79B5F0" stroke-opacity=".16"/>
+    <path d="M900 130H1440M870 190H1440M840 250H1440" stroke="#79B5F0" stroke-opacity=".16"/>
+    <rect x="1138" y="104" width="180" height="180" fill="none" stroke="#4D9CF0" stroke-opacity=".72" stroke-width="1.4"/>
+    <rect x="1170" y="136" width="116" height="116" fill="#153D6C" fill-opacity=".42" stroke="#54D3EE" stroke-opacity=".55"/>
+    <path d="M1190 194H1266M1228 156V232" stroke="#77BDF4" stroke-width="1.5" stroke-opacity=".75"/>
+    <circle cx="1228" cy="194" r="23" fill="none" stroke="#54D3EE" stroke-width="2"/>
+    <circle cx="1228" cy="194" r="4" fill="#54D3EE"/>
+    <path d="M1138 104L1098 64M1318 284L1358 324" stroke="#54D3EE" stroke-width="2"/>
+    <g fill="#8CB9E8" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">
+      <text x="1370" y="116" text-anchor="end">SYSTEMS</text>
+      <text x="1370" y="136" text-anchor="end">&amp; SECURITY</text>
+    </g>
+  </g>
+  <rect x="72" y="83" width="4" height="150" rx="2" fill="url(#accent)"/>
+  <text x="102" y="174" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="7">ALKHADY</text>
+  <text x="106" y="218" fill="#A9C6E5" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2.2">CYBERSECURITY  ·  SOFTWARE DEVELOPMENT  ·  RESEARCH</text>
+  <path d="M105 246H455" stroke="url(#accent)" stroke-width="3"/>
+  <text x="106" y="275" fill="#C2D4E8" font-family="Arial, Helvetica, sans-serif" font-size="15">Learning how systems work, where they fail, and how to build more secure software.</text>
+  <g fill="#9CB8D8" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">
+    <text x="72" y="319">OFFENSIVE SECURITY</text>
+    <text x="290" y="319">LOW-LEVEL SYSTEMS</text>
+    <text x="520" y="319">ENGINEERING</text>
+  </g>
+  <g stroke="#54D3EE" stroke-width="2">
+    <path d="M258 314V323M488 314V323"/>
+  </g>
+</svg>
