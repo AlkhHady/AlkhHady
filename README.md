@@ -1,153 +1,52 @@
-# AlkhHady
-
-<div align="center">
-
-<img src="assets/hero.gif" width="100%" alt="Singularity animated blue header" />
-
-**Cybersecurity Researcher · Aspiring Red Teamer · Developer**
-
-Understanding systems, finding weaknesses, and building things that matter.
-
-[GitHub](https://github.com/AlkhHady) · [Repositories](https://github.com/AlkhHady?tab=repositories) · [Security Research](https://github.com/AlkhHady/security-research)
-
-</div>
-
----
-
-## About Me
-
-I'm interested in understanding how systems work, how they fail, and how they can be made more secure.
-
-My primary interest lies in **offensive security**, particularly Red Team operations, vulnerability research, and low-level system exploitation. Beyond cybersecurity, I enjoy building software and experimenting with technologies across different areas of engineering.
-
-- Interested in Red Teaming and offensive security.
-- Exploring reverse engineering and binary exploitation.
-- Learning Linux internals, system architecture, and low-level programming.
-- Building software projects that combine practical engineering and problem solving.
-- Documenting my learning process and technical research.
-
-
-## Areas of Interest
-
-| Domain | Focus |
-|:--|:--|
-| Offensive Security | Red Teaming, Active Directory, Web Application Security |
-| Vulnerability Research | Vulnerability Analysis, Exploitation Fundamentals |
-| Low-Level Engineering | x86-64 Assembly, Linux Internals, Debugging |
-| Software Development | Backend Engineering, System Design |
-| Research | Reverse Engineering, Binary Exploitation |
-
-
-## Tech Stack & Tools
-
-**Languages**
-
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+  <img alt="AlkhHady: Computer Engineering | Security Architect | Cyber Security. Cinematic title card: a black hole whose accretion disk is drawn from 311 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+</picture>
 </p>
 
-**Environment & Tools**
+<p align="center"><b>AlkhHady</b> · Computer Engineering | Security Architect | Cyber Security</p>
 
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GDB-333333?style=flat-square"/>
+
+> **Mission brief.** I'm a cybersecurity enthusiast and software developer interested in understanding how systems work, how vulnerabilities emerge, and how software can be built more securely.
+
+My primary interests include offensive security, Red Team operations, vulnerability research, reverse engineering, and low-level exploitation. I also enjoy building software and exploring system engineering through hands-on projects and technical research.
+>
+> **Current objective.** Currently focused on developing my skills in offensive security, system internals, and software exploitation.  Exploring Active Directory security, Linux internals, x86-64 assembly, and binary exploitation while building security tools and practical projects with Go, C, and Python.
+
+#### Telemetry
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 311 contributions in the last 12 months, 34 active days, longest streak 7 days, 2 stars, 3 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+</picture>
 </p>
 
-**Security Tools**
+<details>
+<summary><sub>Reading the instruments</sub></summary>
 
-<p>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Netcat-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/Impacket-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/BloodHound-FF4444?style=flat-square"/>
-<img src="https://img.shields.io/badge/NetExec-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/Kerbrute-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mimikatz-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hashcat-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/John_the_Ripper-333333?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hydra-333333?style=flat-square"/>
+- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day. Inner rings orbit faster, as they would around a real black hole.
+- **Orbit:** contributions per month, plotted as a closed trajectory; the beacon marks the busiest month.
+- **Spectral composition:** language share by bytes across public repositories.
+- **Light theme:** rendered as a photographic negative, the way astronomical survey plates were printed.
+
+<sub>Artwork: original animated SVG, generated by README Templates · template: Singularity. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+#### Flight log
+
+- `MSN-01` **[security-research](https://github.com/AlkhHady/security-research)**  
+  <sub>Python · ★ 1</sub>
+- `MSN-02` **[security-tools](https://github.com/AlkhHady/security-tools)**  
+  <sub>Python · ★ 1</sub>
+- `MSN-03` **[Nether](https://github.com/AlkhHady/Nether)**  
+  <sub>Go</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+</picture>
 </p>
-
-
-## Selected Projects
-
-### Anti-Venom
-**Cybersecurity · Browser Security · Machine Learning**
-
-A security-focused project designed to identify suspicious websites and potentially harmful online content through domain analysis, URL inspection, keyword detection, and visual recognition.
-
-[View Repository](https://github.com/AlkhHady/Anti-Venom)
-
-### VocaLine
-**AI · Healthcare Technology · Full-Stack Development**
-
-An AI-powered voice companion designed to support hospitalized patients through interactive conversations, emergency detection, and nurse notification workflows.
-
-**Contribution:** Backend Development & QA Testing  
-**Tech Stack:** TypeScript, Python, Docker, PostgreSQL
-
-[Team Repository](https://github.com/labubungoding/VocaLineV3)
-
-
-## Security Research & Writeups
-
-I document my learning process, technical investigations, and security research through practical writeups.
-
-| Topic | Description |
-|:--|:--|
-| Active Directory | Enumeration, authentication, and attack paths |
-| Web Security | Vulnerability analysis and exploitation |
-| Linux Privilege Escalation | System enumeration and privilege boundaries |
-| Windows Security | Windows internals and privilege escalation |
-| Exploit Development | Binary analysis and exploitation fundamentals |
-
-[Explore my Security Research Repository](https://github.com/AlkhHady/security-research)
-
-
-## Current Learning Path
-
-```text
-Offensive Security
-├── Active Directory
-├── Web Application Pentesting
-└── Red Team Operations
-
-Low-Level Engineering
-├── Linux Internals
-├── x86-64 Assembly
-├── Reverse Engineering
-└── Exploit Development
-```
-
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AlkhHady&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlkhHady&layout=compact&theme=github_dark&hide_border=true" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=AlkhHady&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
-
----
-
-<div align="center">
-
-*Understand the system. Find its weaknesses. Build something better.*
-
-</div>
