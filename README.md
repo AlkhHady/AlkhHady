@@ -88,6 +88,9 @@ The technologies and tools below reflect the areas I work with or am currently e
   <sub>Python · ★ 1</sub>
 - `TAB 03` **[Nether](https://github.com/AlkhHady/Nether)**  
   <sub>Go</sub>
+- `TAB 04` **[WinNyx](https://github.com/AlkhHady/WinNyx)**  
+  <sub>Go</sub>
+
 
 <p align="center">
 <picture>
