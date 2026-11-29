@@ -36,6 +36,50 @@ My primary interests include offensive security, Red Team operations, vulnerabil
 
 </details>
 
+
+## Technical toolkit
+
+The technologies and tools below reflect the areas I work with or am currently exploring. They are not intended as proficiency ratings.
+
+**Programming languages**
+
+<p>
+<img src="https://img.shields.io/badge/Java-174A78?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C-245A91?style=flat-square&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-245A91?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Go-087EA4?style=flat-square&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Python-245A91?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-2868A8?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+
+**Operating systems, environment & development**
+
+<p>
+<img src="https://img.shields.io/badge/Linux-334B65?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Fedora-245A91?style=flat-square&logo=fedora&logoColor=white" alt="Fedora" />
+<img src="https://img.shields.io/badge/Kali_Linux-176B88?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+<img src="https://img.shields.io/badge/Docker-2868A8?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-334B65?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GDB-334B65?style=flat-square" alt="GDB" />
+</p>
+
+**Security, analysis & testing tools**
+
+<p>
+<img src="https://img.shields.io/badge/Nmap-245A91?style=flat-square" alt="Nmap" />
+<img src="https://img.shields.io/badge/Wireshark-176B88?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Burp_Suite-245A91?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Netcat-334B65?style=flat-square" alt="Netcat" />
+<img src="https://img.shields.io/badge/Impacket-334B65?style=flat-square" alt="Impacket" />
+<img src="https://img.shields.io/badge/BloodHound-245A91?style=flat-square" alt="BloodHound" />
+<img src="https://img.shields.io/badge/NetExec-334B65?style=flat-square" alt="NetExec" />
+<img src="https://img.shields.io/badge/Kerbrute-334B65?style=flat-square" alt="Kerbrute" />
+<img src="https://img.shields.io/badge/Mimikatz-334B65?style=flat-square" alt="Mimikatz" />
+<img src="https://img.shields.io/badge/Hashcat-334B65?style=flat-square" alt="Hashcat" />
+<img src="https://img.shields.io/badge/John_the_Ripper-334B65?style=flat-square" alt="John the Ripper" />
+<img src="https://img.shields.io/badge/Hydra-334B65?style=flat-square" alt="Hydra" />
+</p>
+
 #### Open tabs
 
 - `TAB 01` **[security-research](https://github.com/AlkhHady/security-research)**  
