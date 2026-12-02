@@ -8,11 +8,11 @@
 <p align="center"><b>AlkhHady</b> · Computer Engineering | Security Architect | Cyber Security</p>
 
 
-**In focus.** I'm a cybersecurity enthusiast and software developer interested in understanding how systems work, how vulnerabilities emerge, and how software can be built more securely.
+**In focus.** Im a cybersecurity enthusiast and software developer interested in understanding how systems work, how vulnerabilities emerge, and how software can be built more securely.
 
-My primary interests include offensive security, Red Team operations, vulnerability research, reverse engineering, and low-level exploitation. I also enjoy building software and exploring system engineering through hands-on projects and technical research.
+My primary interests include offensive security, Red Team operations, vulnerability research, reverse engineering, and low level exploitation. I also building software or tools and exploring system engineering through hands on projects and technical research.
 
-**Currently hyperfocused on:** Currently focused on developing my skills in offensive security, system internals, and software exploitation.  Exploring Active Directory security, Linux internals, x86-64 assembly, and binary exploitation while building security tools and practical projects with Go, C, and Python.
+**Currently hyperfocused on:** Currently focused on offensive security, system internals, building tools and software exploitation.  Exploring Active Directory security, Linux internals, x86-64 assembly, and binary exploitation while building security tools and practical projects with Go, C, and Python.
 
 #### Signal
 
