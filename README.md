@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-<p align="center"><b>AlkhHady</b> · Computer Engineering | Security Architect | Cyber Security</p>
+<p align="center"><b>AlkhHady</b> · Computer Engineering | Offensive Security | Cyber Security</p>
 
 
 **In focus.** Im a cybersecurity enthusiast and software developer interested in understanding how systems work, how vulnerabilities emerge, and how software can be built more securely.
