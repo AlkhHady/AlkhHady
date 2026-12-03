@@ -84,11 +84,9 @@ The technologies and tools below reflect the areas I work with or am currently e
 
 - `TAB 01` **[security-research](https://github.com/AlkhHady/security-research)**  
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[security-tools](https://github.com/AlkhHady/security-tools)**  
-  <sub>Python · ★ 1</sub>
-- `TAB 03` **[Nether](https://github.com/AlkhHady/Nether)**  
+- `TAB 02` **[Nether](https://github.com/AlkhHady/Nether)**  
   <sub>Go</sub>
-- `TAB 04` **[WinNyx](https://github.com/AlkhHady/WinNyx)**  
+- `TAB 03` **[WinNyx](https://github.com/AlkhHady/WinNyx)**  
   <sub>Go</sub>
 
 
