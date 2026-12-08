@@ -1,25 +1,25 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="AlkhHady: Computer Engineering | Security Architect | Cyber Security. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="AlkhHady: Computer Engineering | Offensive sec | Cyber Security. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “go &gt; rust. hahahyy”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>AlkhHady</b> · Computer Engineering | Offensive Security | Cyber Security</p>
+<p align="center"><b>AlkhHady</b> · Computer Engineering | Offensive sec | Cyber Security</p>
 
 
 **In focus.** Im a cybersecurity enthusiast and software developer interested in understanding how systems work, how vulnerabilities emerge, and how software can be built more securely.
 
-My primary interests include offensive security, Red Team operations, vulnerability research, reverse engineering, and low level exploitation. I also building software or tools and exploring system engineering through hands on projects and technical research.
+i'm mainly interested in offensive security, Red Team operations, vulnerability research, reverse engineering, and binary exploitation. I also  building software and security tools through hands on projects.
 
-**Currently hyperfocused on:** Currently focused on offensive security, system internals, building tools and software exploitation.  Exploring Active Directory security, Linux internals, x86-64 assembly, and binary exploitation while building security tools and practical projects with Go, C, and Python.
+**Currently hyperfocused on:** Currently, i'm learning more about Active Directory security, Linux internals, x86-64 assembly, and binary exploitation while building tools with Go, C, and Python.
 
 #### Signal
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 311 contributions on 34 active days, biggest hyperfocus episode 2 days and 98 contributions. Longest streak 7 days, 2 stars, 3 followers, 1 years on GitHub. Languages: Go 79%, Python 21%, Perl 0%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 331 contributions on 38 active days, biggest hyperfocus episode 2 days and 98 contributions. Longest streak 7 days, 3 stars, 3 followers, 1 years on GitHub. Languages: Go 97%, Python 3%, Perl 0%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -36,63 +36,20 @@ My primary interests include offensive security, Red Team operations, vulnerabil
 
 </details>
 
-
-## Technical toolkit
-
-The technologies and tools below reflect the areas I work with or am currently exploring. They are not intended as proficiency ratings.
-
-**Programming languages**
-
-<p>
-<img src="https://img.shields.io/badge/Java-174A78?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/C-245A91?style=flat-square&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-245A91?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Go-087EA4?style=flat-square&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Python-245A91?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/TypeScript-2868A8?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-</p>
-
-**Operating systems, environment & development**
-
-<p>
-<img src="https://img.shields.io/badge/Linux-334B65?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Fedora-245A91?style=flat-square&logo=fedora&logoColor=white" alt="Fedora" />
-<img src="https://img.shields.io/badge/Kali_Linux-176B88?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/Docker-2868A8?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-334B65?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GDB-334B65?style=flat-square" alt="GDB" />
-</p>
-
-**Security, analysis & testing tools**
-
-<p>
-<img src="https://img.shields.io/badge/Nmap-245A91?style=flat-square" alt="Nmap" />
-<img src="https://img.shields.io/badge/Wireshark-176B88?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-<img src="https://img.shields.io/badge/Burp_Suite-245A91?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-<img src="https://img.shields.io/badge/Netcat-334B65?style=flat-square" alt="Netcat" />
-<img src="https://img.shields.io/badge/Impacket-334B65?style=flat-square" alt="Impacket" />
-<img src="https://img.shields.io/badge/BloodHound-245A91?style=flat-square" alt="BloodHound" />
-<img src="https://img.shields.io/badge/NetExec-334B65?style=flat-square" alt="NetExec" />
-<img src="https://img.shields.io/badge/Kerbrute-334B65?style=flat-square" alt="Kerbrute" />
-<img src="https://img.shields.io/badge/Mimikatz-334B65?style=flat-square" alt="Mimikatz" />
-<img src="https://img.shields.io/badge/Hashcat-334B65?style=flat-square" alt="Hashcat" />
-<img src="https://img.shields.io/badge/John_the_Ripper-334B65?style=flat-square" alt="John the Ripper" />
-<img src="https://img.shields.io/badge/Hydra-334B65?style=flat-square" alt="Hydra" />
-</p>
-
 #### Open tabs
 
-- `TAB 01` **[security-research](https://github.com/AlkhHady/security-research)**  
+- `TAB 01` **[security-research](https://github.com/AlkhHady/security-research)** · collections of ctf, room and challange writeups  
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[Nether](https://github.com/AlkhHady/Nether)**  
+- `TAB 02` **[WinNyx](https://github.com/AlkhHady/WinNyx)** · Windows Credential Harvesting , AD Environment, Windows Privilege Escalation Tool  
+  <sub>Go · ★ 1</sub>
+- `TAB 03` **[Nether](https://github.com/AlkhHady/Nether)** · Comperhensive Enumeration tool for Web App. Enumeration subdirectory, files, subdomain and virtual domain.  
+  <sub>Go · ★ 1</sub>
+- `TAB 04` **[ThreadSpire](https://github.com/AlkhHady/ThreadSpire)** · Framework Cyber Attack Chain with 3D visual website   
   <sub>Go</sub>
-- `TAB 03` **[WinNyx](https://github.com/AlkhHady/WinNyx)**  
-  <sub>Go</sub>
-
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. thanks bye bye" src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
