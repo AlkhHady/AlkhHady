@@ -1,0 +1,212 @@
+{
+  "username": "AlkhHady",
+  "name": "AlkhHady",
+  "tagline": "Computer Engineering student",
+  "focus": "Offensive security  \u00b7  Reverse engineering  \u00b7  Binary exploitation",
+  "website": "https://porto.alkhahady.my.id",
+  "photo_crop": [
+    300,
+    150,
+    625,
+    550
+  ],
+  "about": [
+    [
+      "focus: AD, Linux internals, x86-64 asm & binary exploitation"
+    ],
+    [
+      "building security tools with Go, C and Python"
+    ],
+    [
+      "shipped ThreadSpire, WinNyx, Nether and security-research"
+    ],
+    [
+      "into Red Team ops, vulnerability research, reverse engineering & exploit dev"
+    ],
+    [
+      "init: Computer Engineering student, cybersecurity & low-level"
+    ]
+  ],
+  "stack": [
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "C",
+      "icon": "c"
+    },
+    {
+      "name": "Codex",
+      "icon": "openai"
+    },
+    {
+      "name": "Antigravity",
+      "glyph": "AG"
+    },
+    {
+      "name": "Kali Linux",
+      "icon": "kalilinux"
+    },
+    {
+      "name": "Fedora",
+      "icon": "fedora"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "GDB",
+      "glyph": "gdb"
+    },
+    {
+      "name": "Ghidra",
+      "glyph": "gh"
+    },
+    {
+      "name": "Nmap",
+      "glyph": "nmap"
+    },
+    {
+      "name": "Burp Suite",
+      "icon": "burpsuite"
+    },
+    {
+      "name": "ffuf",
+      "glyph": "ffuf"
+    },
+    {
+      "name": "NetExec",
+      "glyph": "nxc"
+    },
+    {
+      "name": "Impacket",
+      "glyph": "imp"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "ThreadSpire",
+      "description": "Cyber kill chain framework with a 3D website that visualizes live activity from the tool environment.",
+      "tags": [
+        "Go",
+        "3D",
+        "Cyber Kill Chain"
+      ]
+    },
+    {
+      "repo": "security-research",
+      "description": "Collection of write-ups, research and CTF notes.",
+      "tags": [
+        "Python",
+        "CTF",
+        "Write-ups"
+      ]
+    },
+    {
+      "repo": "WinNyx",
+      "description": "Windows credential harvesting, Active Directory environment and Windows privilege escalation tool.",
+      "tags": [
+        "Go",
+        "Active Directory",
+        "PrivEsc"
+      ]
+    },
+    {
+      "repo": "Nether",
+      "description": "Web app enumeration tool for subdirectories, files, subdomains, and virtual domains.",
+      "tags": [
+        "Go",
+        "Enumeration",
+        "Recon"
+      ]
+    }
+  ],
+  "photo_mask": [
+    [
+      22,
+      120
+    ],
+    [
+      45,
+      65
+    ],
+    [
+      100,
+      25
+    ],
+    [
+      160,
+      13
+    ],
+    [
+      240,
+      20
+    ],
+    [
+      300,
+      65
+    ],
+    [
+      325,
+      110
+    ],
+    [
+      310,
+      170
+    ],
+    [
+      298,
+      210
+    ],
+    [
+      295,
+      235
+    ],
+    [
+      280,
+      270
+    ],
+    [
+      260,
+      305
+    ],
+    [
+      225,
+      320
+    ],
+    [
+      215,
+      360
+    ],
+    [
+      200,
+      400
+    ],
+    [
+      0,
+      400
+    ],
+    [
+      30,
+      370
+    ],
+    [
+      95,
+      280
+    ],
+    [
+      70,
+      235
+    ],
+    [
+      25,
+      180
+    ]
+  ]
+}
